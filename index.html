@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAZAFUGA C&M</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div id="main-screen" class="screen">
+    <h1>CAZAFUGAS C&M</h1>
+    <button id="start-btn">Iniciar</button>
+  </div>
+
+  <div id="gallery-screen" class="screen hidden">
+    <button id="prev-btn">&#9665;</button>
+
+    <div id="workspace">
+      <img id="image-display" src="" alt="Imagen de fuga" />
+    </div>
+
+    <button id="next-btn">&#9655;</button>
+  </div>
+
+  <!-- Semáforo (toolbar) -->
+  <div id="toolbar"></div>
+
+  <!-- Botón fijo fuera del semáforo -->
+  <button id="download-summary-btn" type="button">Descargar resumen</button>
+</body>
+</html>
